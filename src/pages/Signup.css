@@ -1,0 +1,28 @@
+.signup-modal h1 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.signup-modal .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.signup-modal label {
+    font-size: 16px;
+}
+
+.signup-modal .actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+}
+
+.enter-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 8px 32px;
+    font-size: 16px;
+}

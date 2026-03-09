@@ -1,0 +1,33 @@
+.main-container {
+    max-width: 800px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background-color: var(--surface-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.main-header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 27px 37px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.main-header h1 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.main-content {
+    padding: 24px;
+    flex: 1;
+}
+
+@media (max-width: 800px) {
+    .main-container {
+        max-width: 100%;
+    }
+}

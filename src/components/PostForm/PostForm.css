@@ -1,0 +1,56 @@
+.post-form-container {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.post-form-container.is-modal {
+    padding: 0;
+}
+
+.form-title {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.post-form-container .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.post-form-container label {
+    font-size: 16px;
+}
+
+.post-form-container textarea {
+    resize: none;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.submit-button {
+    padding: 8px 32px;
+    color: #fff;
+    font-size: 16px;
+}
+
+.submit-button.create {
+    background-color: var(--primary-color);
+}
+
+.submit-button.save {
+    background-color: var(--success-color);
+}
+
+.cancel-button {
+    background-color: #fff;
+    border: 1px solid var(--border-color);
+    padding: 8px 32px;
+    font-size: 16px;
+}

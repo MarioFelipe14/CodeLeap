@@ -1,0 +1,50 @@
+# Implementation Plan - CodeLeap Network Frontend
+
+Building a modern, responsive, and high-performance social networking frontend using React and Vite, following the `react-best-practices` skill guidelines.
+
+## User Review Required
+
+> [!IMPORTANT]
+> I will be using the CodeLeap public API at `https://dev.codeleap.co.uk/careers/` for post management.
+> The username will be stored locally to simulate a "session" without a proper backend authentication system as requested.
+
+## Proposed Changes
+
+### Core Architecture
+- **Framework**: React 18+ with Vite
+- **State Management**: React Context for Auth, SWR for server state
+- **Styling**: Vanilla CSS for maximum control and performance (per user instructions)
+- **Icons**: Lucide-react
+- **Date Handling**: date-fns
+
+### Components
+
+#### [NEW] [AuthContext.tsx](file:///c:/PROJETO/CodeLeap/src/contexts/AuthContext.tsx)
+Context to manage the username and persistence in localStorage.
+
+#### [NEW] [Signup.tsx](file:///c:/PROJETO/CodeLeap/src/pages/Signup.tsx)
+The entry screen where users provide their username.
+
+#### [NEW] [Main.tsx](file:///c:/PROJETO/CodeLeap/src/pages/Main.tsx)
+The main feed screen containing the post creation form and the list of posts.
+
+#### [NEW] [PostForm.tsx](file:///c:/PROJETO/CodeLeap/src/components/PostForm.tsx)
+Reusable form component for creating and editing posts.
+
+#### [NEW] [PostCard.tsx](file:///c:/PROJETO/CodeLeap/src/components/PostCard.tsx)
+Component to display individual posts with edit/delete actions.
+
+#### [NEW] [Modal.tsx](file:///c:/PROJETO/CodeLeap/src/components/Modal.tsx)
+Generic modal wrapper for delete confirmation and edit form.
+
+## Verification Plan
+
+### Automated Tests
+- I will verify the build process using `npm run build`.
+- I will check for any linting issues.
+
+### Manual Verification
+- Verify that the signup screen correctly saves the username.
+- Verify that posts can be created and appear in the list.
+- Verify that edit and delete actions are only available for the user's own posts.
+- Verify the responsive design on different screen sizes.
